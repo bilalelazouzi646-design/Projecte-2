@@ -1,2 +1,9 @@
-# Aquest fitxer està buit a propòsit.
-# L'exercici 1 (l'àrea del quadrat) està fet al fitxer main.py
+# Exercici 1: area d'un quadrat
+
+# demanem quant mesura el costat
+costat = float(input("Introdueix la mida del costat: "))
+
+# l'area es costat per costat
+area = costat * costat
+
+print("L'area del quadrat es:", area)
