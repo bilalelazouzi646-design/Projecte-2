@@ -1,11 +1,16 @@
-num1 = int(input("Introdueix el primer número: "))
-num2 = int(input("Introdueix el segon número: "))
+# Exercici 2: operacions amb dos números enters
 
-print("Suma:", num1 + num2)
-print("Resta:", num1 - num2)
-print("Multiplicació:", num1 * num2)
+numero1 = int(input("Introdueix el primer número: "))
+numero2 = int(input("Introdueix el segon número: "))
 
-if num2 != 0:
-    print("Divisió:", num1 / num2)
+# Fem les operacions bàsiques i les mostrem
+print("Suma:", numero1 + numero2)
+print("Resta:", numero1 - numero2)
+print("Multiplicació:", numero1 * numero2)
+
+# Abans de dividir mirem que el segon número no sigui 0,
+# perquè dividir entre 0 dona error
+if numero2 != 0:
+    print("Divisió:", numero1 / numero2)
 else:
     print("No es pot dividir entre 0")
