@@ -26,9 +26,7 @@ def aplicar_descompte(preu, tipus_client):
     elif tipus_client == "habitual":
         preu_final = preu - preu * 0.15
     else:
-        print("Error: tipus de client no vàlid")
-        preu_final = preu
-    return preu_final
+ return preu_final
 
 print(aplicar_descompte(100, "particular"))
 print(aplicar_descompte(100, "empresa"))

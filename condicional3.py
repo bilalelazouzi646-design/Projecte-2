@@ -5,3 +5,4 @@ elif numero < 0:
     print("El número és negatiu.")
 else:
     print("El número és zero.")
+ 
